@@ -1,4 +1,4 @@
-# k5-track1-2A202603603-NguyenTranTuTran
+# K5-Track1-2A202603603-NguyenTranTuTran
 
 Lab Ngày 16 · Teardown sản phẩm AI: **Canva (Canva AI / Magic Studio)**
 
