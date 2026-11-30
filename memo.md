@@ -127,13 +127,23 @@
 
 ## §5 AI log
 
-*Ghi nhận minh bạch vai trò của bạn (người chọn nền tảng, cung cấp bối cảnh thực tế, chỉnh sửa và đính chính) và phần hỗ trợ của AI trong quá trình hoàn thành bài teardown.*
+*Ghi nhận minh bạch phần tự chọn/tự quyết, phần AI hỗ trợ, cũng như các bước chỉnh sửa, đính chính và kiểm tra lại:*
 
-| Việc | Ai làm? | Bạn đã kiểm lại, chỉnh sửa và đính chính thế nào |
-| --- | --- | --- |
-| **Chọn nền tảng phân tích (`Canva / Canva AI`) & xác định góc nhìn thực tế** | `Bạn (Nguyễn Trần Tú Trân)` | Bạn trực tiếp chọn **Canva (có AI)** dựa trên kinh nghiệm làm marketing thực tế nhiều năm (dùng Photoshop/Illustrator + lấy mẫu Freepik/PowerPoint → chuyển sang Canva → 1,5 năm nay giảm tự dùng Canva còn 10–20% nhờ tích hợp Gemini/ChatGPT với Canva). |
-| **Chuẩn hóa đề bài `de-bai.md` & tạo khung báo cáo `memo.md`** | `AI` (theo yêu cầu của `Bạn`) | Bạn yêu cầu định dạng lại `de-bai.md` cho chuẩn kèm bảng mục lục/nội dung và tạo khung `memo.md` đúng quy ước nộp bài; bạn kiểm tra lại bố cục trước khi điền nội dung. |
-| **Thu thập nguồn công khai & dựng Timeline (§1) + bằng chứng tích hợp (§3)** | `AI` | AI tra cứu và tổng hợp các mốc từ Canva Newsroom, PCWorld, MarTech, Fortune, ConstellationR, OpenAI, Futurum, AIToolRadar. **Bạn cần mở kiểm tra lại từng link gốc** trên trình duyệt để xác nhận ngày tháng và nội dung (lưu ý một số trang như `canva.com/newsroom` chặn bot đọc tự động). |
-| **Chỉnh sửa, bổ sung lý do chọn & hoàn thiện JTBD + Bốn lực (§2)** | `Bạn + AI` | AI dựng khung ban đầu từ review công khai; **bạn trực tiếp chỉnh sửa và bổ sung các ý thực tế cốt lõi** mà AI chưa nêu đủ: thói quen tìm mẫu trên **Freepik**/PowerPoint, rào cản học Adobe tốn 1 tháng – 1 năm mà học xong chưa chắc làm đẹp theo gu, ưu điểm giao diện Canva nhìn vào dùng ngay và làm video/animation đơn giản hiệu quả. |
-| **Phân tích Wrapper hay Moat (§3) & viết Dự đoán (§4)** | `AI + Bạn` | AI đề xuất bóc 8 lớp, phân tách nhãn *Bù model yếu* vs *Bền*, thử nghiệm “chép trong 6 tháng”, viết câu kết luận có vế *“sai nếu”* và 2 dự đoán dựa trên bối cảnh thực tế bạn cung cấp. Bạn tự rà soát lại các đánh giá, phân biệt rõ phần có nguồn với phần `(giả định)` trước khi chốt. |
-| **Tạo repo GitHub, đính chính tên/link repo & push bài nộp** | `Bạn + AI` | AI khởi tạo Git cục bộ; bạn tự tạo repo trên tài khoản GitHub (`trannguyentran1997`), sau đó **bạn phát hiện và đính chính lại đúng tên/link repo** theo chuẩn bài (`K5-Track1-2A202603603-NguyenTranTuTran` thay vì chữ thường theo tên thư mục) để AI cập nhật `origin`, sửa tiêu đề `README.md` và push lên nhánh `main`. |
+- **Chọn nền tảng & định hướng góc nhìn thực tế (Mình thực hiện):**
+  - Mình trực tiếp chọn sản phẩm **Canva (có AI)** để phân tích theo đúng 3 tiêu chí của đề bài.
+  - Mình cung cấp toàn bộ bối cảnh làm marketing thực tế nhiều năm: từ dùng Photoshop/Illustrator và tìm mẫu trên Freepik/PowerPoint → chuyển sang Canva → 1,5 năm gần đây tỷ lệ tự thiết kế trực tiếp trên Canva giảm còn khoảng 10–20% do dùng Gemini/ChatGPT tạo trước rồi đưa sang Canva tinh chỉnh.
+- **Chuẩn hóa đề bài & cấu trúc bài làm (AI hỗ trợ theo yêu cầu của mình):**
+  - AI hỗ trợ định dạng lại file `de-bai.md` cho chuẩn Markdown kèm mục lục, bảng nội dung và dựng khung `memo.md` đúng thứ tự nộp bài.
+  - Mình kiểm tra lại bố cục và yêu cầu điều chỉnh hình thức trình bày ở §5 sang dạng gạch đầu dòng cho rõ ràng.
+- **Thu thập nguồn công khai cho Timeline (§1) & tích hợp (§3) (AI thực hiện):**
+  - AI tìm kiếm, tổng hợp 6 mốc chiến lược lớn của Canva và các nguồn về Canva MCP, Google Workspace, Brand Kit, OpenAI Apps/Canvas, Gemini, cũng như tổng hợp phản ánh người dùng trên Reddit/AIToolRadar.
+  - **Cách kiểm lại:** Mình mở kiểm tra lại các link nguồn gốc (Canva Newsroom, PCWorld, MarTech, Fortune, ConstellationR, OpenAI, Futurum, AIToolRadar) để đối chiếu ngày tháng và nội dung thực tế.
+- **Chỉnh sửa và bổ sung §2 JTBD & bốn lực (Mình chỉnh sửa từ bản nháp của AI):**
+  - AI gợi ý khung JTBD và 4 lực ban đầu dựa trên nguồn công khai.
+  - **Phần mình trực tiếp chỉnh sửa & bổ sung:** Bổ sung thói quen dùng PowerPoint và tìm mẫu trên **Freepik** trước đây; nhấn mạnh rào cản học Photoshop/Illustrator mất từ 1 tháng đến cả năm mà học xong chưa chắc thiết kế đẹp theo gu; làm rõ điểm kéo của Canva là giao diện nhìn vào dùng được ngay và làm video/animation đơn giản hiệu quả.
+- **Phân tích Wrapper hay Moat (§3) & Dự đoán (§4) (AI đề xuất + Mình rà soát):**
+  - AI giúp bóc 8 lớp, phân tách nhãn *Bù model yếu* vs *Bền*, thử nghiệm “chép trong 6 tháng”, viết câu kết luận có vế *“sai nếu”* và 2 dự đoán dựa trên bối cảnh thực tế mình đã nêu.
+  - **Cách kiểm lại:** Mình tự rà soát lại các đánh giá theo đúng trải nghiệm dùng thực tế, giữ rõ ranh giới giữa phần có link dẫn chứng và phần `(giả định)`.
+- **Thiết lập Git, đính chính tên repo & bảo mật thông tin (Mình đính chính + AI thực hiện lệnh):**
+  - Mình tự tạo repository trên GitHub, phát hiện và **đính chính lại đúng quy ước tên repo nộp bài** (`K5-Track1-2A202603603-NguyenTranTuTran`) để AI cập nhật lại `origin`, đồng bộ tiêu đề `README.md` và đẩy bài lên nhánh `main`.
+  - Mình yêu cầu rà soát và **xóa bỏ thông tin cá nhân liên quan đến tài khoản GitHub** khỏi nội dung `memo.md`.
